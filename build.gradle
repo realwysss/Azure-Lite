@@ -1,0 +1,106 @@
+plugins {
+	id 'fabric-loom' version "${loom_version}"
+}
+
+repositories {
+	maven { url = 'https://maven.terraformersmc.com/' }
+}
+
+base {
+	archivesName = "azure-${project.archive_tag}"
+}
+
+loom {
+	mods {
+		"azure" {
+			sourceSet sourceSets.main
+		}
+	}
+}
+
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = "azure-test"
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
+	}
+}
+
+dependencies {
+	gametestImplementation sourceSets.main.output
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	modImplementation files("libs/wysslib.jar")
+	modLocalRuntime files("libs/nuit.jar", "libs/nuit-interop.jar", "libs/totemglow.jar")
+	modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+}
+
+sourceSets.main.compileClasspath = files("libs/sponge-mixin-compile.jar") + sourceSets.main.compileClasspath
+
+version = project.version + "-lite"
+
+processResources {
+	inputs.property "version", project.version
+	if (project.hasProperty("beta")) from("beta")
+	filesMatching("fabric.mod.json") {
+		expand "version": project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	from("LICENSE") { rename { "${it}_${project.name}" } }
+}
+
+remapJar {
+	doLast {
+		def out = archiveFile.get().asFile
+		def tg = file("libs/totemglow.jar")
+		def fs = java.nio.file.FileSystems.newFileSystem(java.net.URI.create("jar:" + out.toURI()), [:])
+		try {
+			def src = new java.util.zip.ZipFile(tg)
+			try {
+				src.entries().each { e ->
+					def n = e.name
+					if (e.isDirectory() || !(n.startsWith("hits/glow/") || n.startsWith("assets/totemglow/") || n == "totemglow.mixins.json")) return
+					def p = fs.getPath("/" + n)
+					if (p.parent != null) java.nio.file.Files.createDirectories(p.parent)
+					src.getInputStream(e).withCloseable { java.nio.file.Files.copy(it, p, java.nio.file.StandardCopyOption.REPLACE_EXISTING) }
+				}
+				def le = src.getEntry("LICENSE")
+				if (le != null) src.getInputStream(le).withCloseable { java.nio.file.Files.copy(it, fs.getPath("/LICENSE_totemglow"), java.nio.file.StandardCopyOption.REPLACE_EXISTING) }
+			} finally {
+				src.close()
+			}
+			def mp = fs.getPath("/fabric.mod.json")
+			def j = new groovy.json.JsonSlurper().parseText(new String(java.nio.file.Files.readAllBytes(mp), "UTF-8"))
+			if (!j.entrypoints.client.contains("hits.glow.Glow")) j.entrypoints.client << "hits.glow.Glow"
+			if (!j.mixins.contains("totemglow.mixins.json")) j.mixins << "totemglow.mixins.json"
+			j.jars = j.jars.findAll { !it.file.contains("totemglow") }
+			java.nio.file.Files.write(mp, groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(j)).getBytes("UTF-8"))
+			def nj = fs.getPath("/META-INF/jars/totemglow.jar")
+			java.nio.file.Files.deleteIfExists(nj)
+		} finally {
+			fs.close()
+		}
+	}
+}
+
+tasks.register("prodClient", net.fabricmc.loom.task.prod.ClientProductionRunTask) {
+	mods.from(remapJar.archiveFile)
+	mods.from(file(System.getProperty("user.home") + "/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-api/0.141.6+1.21.11/c98467cbbaf4d197377266795ae015f4130d65b6/fabric-api-0.141.6+1.21.11.jar"))
+	runDir = file("build/prodrun")
+}

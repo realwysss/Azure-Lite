@@ -1,0 +1,83 @@
+package dev.blrb;
+
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import net.fabricmc.loader.api.FabricLoader;
+
+public class Cfg {
+	public boolean on = true;
+	public int pct = 50;
+	public boolean mv = false;
+	public int qual = 2;
+	public int lim = 20;
+	public int ver = 2;
+	public int ctr = 0;
+	public int mode = 0;
+
+	public static final String[] MN = {"Custom", "Cinematic", "Light", "PvP", "Speed", "Dreamy"};
+	static final int[][] PR = {{}, {60, 25, 2, 0, 0}, {25, 12, 1, 0, 0}, {35, 10, 2, 45, 0}, {70, 30, 2, 20, 1}, {100, 50, 3, 0, 1}};
+
+	static final Gson G = new GsonBuilder().setPrettyPrinting().create();
+	static final Path P = FabricLoader.getInstance().getConfigDir().resolve("blurreborn.json");
+	public static Cfg c = new Cfg();
+
+	public static void ld() {
+		try {
+			if (Files.exists(P)) {
+				Cfg n = dev.wscl.Sv.ld(P, G, Cfg.class);
+				if (n != null) c = n;
+			}
+		} catch (Exception e) {
+			c = new Cfg();
+		}
+		if (c.ver < 2) {
+			c.ver = 2;
+			c.lim = Math.max(c.lim, 20);
+		}
+		c.pct = Math.max(0, Math.min(100, c.pct));
+		c.qual = Math.max(0, Math.min(3, c.qual));
+		c.lim = Math.max(1, Math.min(50, c.lim));
+		c.ctr = Math.max(0, Math.min(100, c.ctr));
+		c.mode = Math.max(0, Math.min(PR.length - 1, c.mode));
+	}
+
+	public static void mode(int m) {
+		c.mode = Math.max(0, Math.min(PR.length - 1, m));
+		if (c.mode == 0) return;
+		int[] p = PR[c.mode];
+		c.pct = p[0];
+		c.lim = p[1];
+		c.qual = p[2];
+		c.ctr = p[3];
+		c.mv = p[4] == 1;
+	}
+
+	public static void sv() {
+		c.pct = Math.max(0, Math.min(100, c.pct));
+		c.qual = Math.max(0, Math.min(3, c.qual));
+		c.lim = Math.max(1, Math.min(50, c.lim));
+		c.ctr = Math.max(0, Math.min(100, c.ctr));
+		try {
+			dev.wscl.Sv.wr(P, G.toJson(c));
+		} catch (Exception e) {
+		}
+	}
+
+	public static boolean on() {
+		return c.on && c.pct > 0;
+	}
+
+	public static float exp() {
+		return c.pct / 100f * 0.1f;
+	}
+
+	public static float cap() {
+		return c.lim / 100f;
+	}
+
+	public static float smp() {
+		return new float[] {8f, 12f, 16f, 24f}[c.qual];
+	}
+}

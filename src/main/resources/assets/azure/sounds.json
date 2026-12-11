@@ -1,0 +1,1170 @@
+{
+  "s1.click": {
+    "sounds": [
+      {
+        "name": "azure:s1/click",
+        "stream": false
+      }
+    ]
+  },
+  "s1.open": {
+    "sounds": [
+      {
+        "name": "azure:s1/open",
+        "stream": false
+      }
+    ]
+  },
+  "s1.close": {
+    "sounds": [
+      {
+        "name": "azure:s1/close",
+        "stream": false
+      }
+    ]
+  },
+  "s1.hit": {
+    "sounds": [
+      {
+        "name": "azure:s1/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s1.join": {
+    "sounds": [
+      {
+        "name": "azure:s1/join",
+        "stream": false
+      }
+    ]
+  },
+  "s1.done": {
+    "sounds": [
+      {
+        "name": "azure:s1/done",
+        "stream": false
+      }
+    ]
+  },
+  "s1.kill": {
+    "sounds": [
+      {
+        "name": "azure:s1/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s1.pop": {
+    "sounds": [
+      {
+        "name": "azure:s1/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s2.click": {
+    "sounds": [
+      {
+        "name": "azure:s2/click",
+        "stream": false
+      }
+    ]
+  },
+  "s2.open": {
+    "sounds": [
+      {
+        "name": "azure:s2/open",
+        "stream": false
+      }
+    ]
+  },
+  "s2.close": {
+    "sounds": [
+      {
+        "name": "azure:s2/close",
+        "stream": false
+      }
+    ]
+  },
+  "s2.hit": {
+    "sounds": [
+      {
+        "name": "azure:s2/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s2.join": {
+    "sounds": [
+      {
+        "name": "azure:s2/join",
+        "stream": false
+      }
+    ]
+  },
+  "s2.done": {
+    "sounds": [
+      {
+        "name": "azure:s2/done",
+        "stream": false
+      }
+    ]
+  },
+  "s2.kill": {
+    "sounds": [
+      {
+        "name": "azure:s2/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s2.pop": {
+    "sounds": [
+      {
+        "name": "azure:s2/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s3.click": {
+    "sounds": [
+      {
+        "name": "azure:s3/click",
+        "stream": false
+      }
+    ]
+  },
+  "s3.open": {
+    "sounds": [
+      {
+        "name": "azure:s3/open",
+        "stream": false
+      }
+    ]
+  },
+  "s3.close": {
+    "sounds": [
+      {
+        "name": "azure:s3/close",
+        "stream": false
+      }
+    ]
+  },
+  "s3.hit": {
+    "sounds": [
+      {
+        "name": "azure:s3/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s3.join": {
+    "sounds": [
+      {
+        "name": "azure:s3/join",
+        "stream": false
+      }
+    ]
+  },
+  "s3.done": {
+    "sounds": [
+      {
+        "name": "azure:s3/done",
+        "stream": false
+      }
+    ]
+  },
+  "s3.kill": {
+    "sounds": [
+      {
+        "name": "azure:s3/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s3.pop": {
+    "sounds": [
+      {
+        "name": "azure:s3/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s4.click": {
+    "sounds": [
+      {
+        "name": "azure:s4/click",
+        "stream": false
+      }
+    ]
+  },
+  "s4.open": {
+    "sounds": [
+      {
+        "name": "azure:s4/open",
+        "stream": false
+      }
+    ]
+  },
+  "s4.close": {
+    "sounds": [
+      {
+        "name": "azure:s4/close",
+        "stream": false
+      }
+    ]
+  },
+  "s4.hit": {
+    "sounds": [
+      {
+        "name": "azure:s4/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s4.join": {
+    "sounds": [
+      {
+        "name": "azure:s4/join",
+        "stream": false
+      }
+    ]
+  },
+  "s4.done": {
+    "sounds": [
+      {
+        "name": "azure:s4/done",
+        "stream": false
+      }
+    ]
+  },
+  "s4.kill": {
+    "sounds": [
+      {
+        "name": "azure:s4/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s4.pop": {
+    "sounds": [
+      {
+        "name": "azure:s4/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s5.click": {
+    "sounds": [
+      {
+        "name": "azure:s5/click",
+        "stream": false
+      }
+    ]
+  },
+  "s5.open": {
+    "sounds": [
+      {
+        "name": "azure:s5/open",
+        "stream": false
+      }
+    ]
+  },
+  "s5.close": {
+    "sounds": [
+      {
+        "name": "azure:s5/close",
+        "stream": false
+      }
+    ]
+  },
+  "s5.hit": {
+    "sounds": [
+      {
+        "name": "azure:s5/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s5.join": {
+    "sounds": [
+      {
+        "name": "azure:s5/join",
+        "stream": false
+      }
+    ]
+  },
+  "s5.done": {
+    "sounds": [
+      {
+        "name": "azure:s5/done",
+        "stream": false
+      }
+    ]
+  },
+  "s5.kill": {
+    "sounds": [
+      {
+        "name": "azure:s5/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s5.pop": {
+    "sounds": [
+      {
+        "name": "azure:s5/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s6.click": {
+    "sounds": [
+      {
+        "name": "azure:s6/click",
+        "stream": false
+      }
+    ]
+  },
+  "s6.open": {
+    "sounds": [
+      {
+        "name": "azure:s6/open",
+        "stream": false
+      }
+    ]
+  },
+  "s6.close": {
+    "sounds": [
+      {
+        "name": "azure:s6/close",
+        "stream": false
+      }
+    ]
+  },
+  "s6.hit": {
+    "sounds": [
+      {
+        "name": "azure:s6/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s6.join": {
+    "sounds": [
+      {
+        "name": "azure:s6/join",
+        "stream": false
+      }
+    ]
+  },
+  "s6.done": {
+    "sounds": [
+      {
+        "name": "azure:s6/done",
+        "stream": false
+      }
+    ]
+  },
+  "s6.kill": {
+    "sounds": [
+      {
+        "name": "azure:s6/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s6.pop": {
+    "sounds": [
+      {
+        "name": "azure:s6/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s7.click": {
+    "sounds": [
+      {
+        "name": "azure:s7/click",
+        "stream": false
+      }
+    ]
+  },
+  "s7.open": {
+    "sounds": [
+      {
+        "name": "azure:s7/open",
+        "stream": false
+      }
+    ]
+  },
+  "s7.close": {
+    "sounds": [
+      {
+        "name": "azure:s7/close",
+        "stream": false
+      }
+    ]
+  },
+  "s7.hit": {
+    "sounds": [
+      {
+        "name": "azure:s7/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s7.join": {
+    "sounds": [
+      {
+        "name": "azure:s7/join",
+        "stream": false
+      }
+    ]
+  },
+  "s7.done": {
+    "sounds": [
+      {
+        "name": "azure:s7/done",
+        "stream": false
+      }
+    ]
+  },
+  "s7.kill": {
+    "sounds": [
+      {
+        "name": "azure:s7/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s7.pop": {
+    "sounds": [
+      {
+        "name": "azure:s7/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s8.click": {
+    "sounds": [
+      {
+        "name": "azure:s8/click",
+        "stream": false
+      }
+    ]
+  },
+  "s8.open": {
+    "sounds": [
+      {
+        "name": "azure:s8/open",
+        "stream": false
+      }
+    ]
+  },
+  "s8.close": {
+    "sounds": [
+      {
+        "name": "azure:s8/close",
+        "stream": false
+      }
+    ]
+  },
+  "s8.hit": {
+    "sounds": [
+      {
+        "name": "azure:s8/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s8.join": {
+    "sounds": [
+      {
+        "name": "azure:s8/join",
+        "stream": false
+      }
+    ]
+  },
+  "s8.done": {
+    "sounds": [
+      {
+        "name": "azure:s8/done",
+        "stream": false
+      }
+    ]
+  },
+  "s8.kill": {
+    "sounds": [
+      {
+        "name": "azure:s8/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s8.pop": {
+    "sounds": [
+      {
+        "name": "azure:s8/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s9.click": {
+    "sounds": [
+      {
+        "name": "azure:s9/click",
+        "stream": false
+      }
+    ]
+  },
+  "s9.open": {
+    "sounds": [
+      {
+        "name": "azure:s9/open",
+        "stream": false
+      }
+    ]
+  },
+  "s9.close": {
+    "sounds": [
+      {
+        "name": "azure:s9/close",
+        "stream": false
+      }
+    ]
+  },
+  "s9.hit": {
+    "sounds": [
+      {
+        "name": "azure:s9/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s9.join": {
+    "sounds": [
+      {
+        "name": "azure:s9/join",
+        "stream": false
+      }
+    ]
+  },
+  "s9.done": {
+    "sounds": [
+      {
+        "name": "azure:s9/done",
+        "stream": false
+      }
+    ]
+  },
+  "s9.kill": {
+    "sounds": [
+      {
+        "name": "azure:s9/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s9.pop": {
+    "sounds": [
+      {
+        "name": "azure:s9/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s10.click": {
+    "sounds": [
+      {
+        "name": "azure:s10/click",
+        "stream": false
+      }
+    ]
+  },
+  "s10.open": {
+    "sounds": [
+      {
+        "name": "azure:s10/open",
+        "stream": false
+      }
+    ]
+  },
+  "s10.close": {
+    "sounds": [
+      {
+        "name": "azure:s10/close",
+        "stream": false
+      }
+    ]
+  },
+  "s10.hit": {
+    "sounds": [
+      {
+        "name": "azure:s10/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s10.join": {
+    "sounds": [
+      {
+        "name": "azure:s10/join",
+        "stream": false
+      }
+    ]
+  },
+  "s10.done": {
+    "sounds": [
+      {
+        "name": "azure:s10/done",
+        "stream": false
+      }
+    ]
+  },
+  "s10.kill": {
+    "sounds": [
+      {
+        "name": "azure:s10/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s10.pop": {
+    "sounds": [
+      {
+        "name": "azure:s10/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s11.click": {
+    "sounds": [
+      {
+        "name": "azure:s11/click",
+        "stream": false
+      }
+    ]
+  },
+  "s11.open": {
+    "sounds": [
+      {
+        "name": "azure:s11/open",
+        "stream": false
+      }
+    ]
+  },
+  "s11.close": {
+    "sounds": [
+      {
+        "name": "azure:s11/close",
+        "stream": false
+      }
+    ]
+  },
+  "s11.hit": {
+    "sounds": [
+      {
+        "name": "azure:s11/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s11.join": {
+    "sounds": [
+      {
+        "name": "azure:s11/join",
+        "stream": false
+      }
+    ]
+  },
+  "s11.done": {
+    "sounds": [
+      {
+        "name": "azure:s11/done",
+        "stream": false
+      }
+    ]
+  },
+  "s11.kill": {
+    "sounds": [
+      {
+        "name": "azure:s11/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s11.pop": {
+    "sounds": [
+      {
+        "name": "azure:s11/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s12.click": {
+    "sounds": [
+      {
+        "name": "azure:s12/click",
+        "stream": false
+      }
+    ]
+  },
+  "s12.open": {
+    "sounds": [
+      {
+        "name": "azure:s12/open",
+        "stream": false
+      }
+    ]
+  },
+  "s12.close": {
+    "sounds": [
+      {
+        "name": "azure:s12/close",
+        "stream": false
+      }
+    ]
+  },
+  "s12.hit": {
+    "sounds": [
+      {
+        "name": "azure:s12/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s12.join": {
+    "sounds": [
+      {
+        "name": "azure:s12/join",
+        "stream": false
+      }
+    ]
+  },
+  "s12.done": {
+    "sounds": [
+      {
+        "name": "azure:s12/done",
+        "stream": false
+      }
+    ]
+  },
+  "s12.kill": {
+    "sounds": [
+      {
+        "name": "azure:s12/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s12.pop": {
+    "sounds": [
+      {
+        "name": "azure:s12/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s13.click": {
+    "sounds": [
+      {
+        "name": "azure:s13/click",
+        "stream": false
+      }
+    ]
+  },
+  "s13.open": {
+    "sounds": [
+      {
+        "name": "azure:s13/open",
+        "stream": false
+      }
+    ]
+  },
+  "s13.close": {
+    "sounds": [
+      {
+        "name": "azure:s13/close",
+        "stream": false
+      }
+    ]
+  },
+  "s13.hit": {
+    "sounds": [
+      {
+        "name": "azure:s13/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s13.join": {
+    "sounds": [
+      {
+        "name": "azure:s13/join",
+        "stream": false
+      }
+    ]
+  },
+  "s13.done": {
+    "sounds": [
+      {
+        "name": "azure:s13/done",
+        "stream": false
+      }
+    ]
+  },
+  "s13.kill": {
+    "sounds": [
+      {
+        "name": "azure:s13/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s13.pop": {
+    "sounds": [
+      {
+        "name": "azure:s13/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s14.click": {
+    "sounds": [
+      {
+        "name": "azure:s14/click",
+        "stream": false
+      }
+    ]
+  },
+  "s14.open": {
+    "sounds": [
+      {
+        "name": "azure:s14/open",
+        "stream": false
+      }
+    ]
+  },
+  "s14.close": {
+    "sounds": [
+      {
+        "name": "azure:s14/close",
+        "stream": false
+      }
+    ]
+  },
+  "s14.hit": {
+    "sounds": [
+      {
+        "name": "azure:s14/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s14.join": {
+    "sounds": [
+      {
+        "name": "azure:s14/join",
+        "stream": false
+      }
+    ]
+  },
+  "s14.done": {
+    "sounds": [
+      {
+        "name": "azure:s14/done",
+        "stream": false
+      }
+    ]
+  },
+  "s14.kill": {
+    "sounds": [
+      {
+        "name": "azure:s14/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s14.pop": {
+    "sounds": [
+      {
+        "name": "azure:s14/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s15.click": {
+    "sounds": [
+      {
+        "name": "azure:s15/click",
+        "stream": false
+      }
+    ]
+  },
+  "s15.open": {
+    "sounds": [
+      {
+        "name": "azure:s15/open",
+        "stream": false
+      }
+    ]
+  },
+  "s15.close": {
+    "sounds": [
+      {
+        "name": "azure:s15/close",
+        "stream": false
+      }
+    ]
+  },
+  "s15.hit": {
+    "sounds": [
+      {
+        "name": "azure:s15/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s15.join": {
+    "sounds": [
+      {
+        "name": "azure:s15/join",
+        "stream": false
+      }
+    ]
+  },
+  "s15.done": {
+    "sounds": [
+      {
+        "name": "azure:s15/done",
+        "stream": false
+      }
+    ]
+  },
+  "s15.kill": {
+    "sounds": [
+      {
+        "name": "azure:s15/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s15.pop": {
+    "sounds": [
+      {
+        "name": "azure:s15/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s16.click": {
+    "sounds": [
+      {
+        "name": "azure:s16/click",
+        "stream": false
+      }
+    ]
+  },
+  "s16.open": {
+    "sounds": [
+      {
+        "name": "azure:s16/open",
+        "stream": false
+      }
+    ]
+  },
+  "s16.close": {
+    "sounds": [
+      {
+        "name": "azure:s16/close",
+        "stream": false
+      }
+    ]
+  },
+  "s16.hit": {
+    "sounds": [
+      {
+        "name": "azure:s16/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s16.join": {
+    "sounds": [
+      {
+        "name": "azure:s16/join",
+        "stream": false
+      }
+    ]
+  },
+  "s16.done": {
+    "sounds": [
+      {
+        "name": "azure:s16/done",
+        "stream": false
+      }
+    ]
+  },
+  "s16.kill": {
+    "sounds": [
+      {
+        "name": "azure:s16/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s16.pop": {
+    "sounds": [
+      {
+        "name": "azure:s16/pop",
+        "stream": false
+      }
+    ]
+  },
+  "s17.click": {
+    "sounds": [
+      {
+        "name": "azure:s17/click",
+        "stream": false
+      }
+    ]
+  },
+  "s17.open": {
+    "sounds": [
+      {
+        "name": "azure:s17/open",
+        "stream": false
+      }
+    ]
+  },
+  "s17.close": {
+    "sounds": [
+      {
+        "name": "azure:s17/close",
+        "stream": false
+      }
+    ]
+  },
+  "s17.hit": {
+    "sounds": [
+      {
+        "name": "azure:s17/hit",
+        "stream": false
+      }
+    ]
+  },
+  "s17.join": {
+    "sounds": [
+      {
+        "name": "azure:s17/join",
+        "stream": false
+      }
+    ]
+  },
+  "s17.done": {
+    "sounds": [
+      {
+        "name": "azure:s17/done",
+        "stream": false
+      }
+    ]
+  },
+  "s17.kill": {
+    "sounds": [
+      {
+        "name": "azure:s17/kill",
+        "stream": false
+      }
+    ]
+  },
+  "s17.pop": {
+    "sounds": [
+      {
+        "name": "azure:s17/pop",
+        "stream": false
+      }
+    ]
+  },
+  "rb.open": {
+    "sounds": [
+      {
+        "name": "azure:rb/open",
+        "stream": false
+      }
+    ]
+  },
+  "rb.close": {
+    "sounds": [
+      {
+        "name": "azure:rb/close",
+        "stream": false
+      }
+    ]
+  },
+  "rb.hover": {
+    "sounds": [
+      {
+        "name": "azure:rb/hover",
+        "stream": false
+      }
+    ]
+  },
+  "rb.on": {
+    "sounds": [
+      {
+        "name": "azure:rb/on",
+        "stream": false
+      }
+    ]
+  },
+  "rb.off": {
+    "sounds": [
+      {
+        "name": "azure:rb/off",
+        "stream": false
+      }
+    ]
+  },
+  "rb.click": {
+    "sounds": [
+      {
+        "name": "azure:rb/click",
+        "stream": false
+      }
+    ]
+  },
+  "rb.page": {
+    "sounds": [
+      {
+        "name": "azure:rb/page",
+        "stream": false
+      }
+    ]
+  },
+  "rb.slide": {
+    "sounds": [
+      {
+        "name": "azure:rb/slide",
+        "stream": false
+      }
+    ]
+  },
+  "rb.modal": {
+    "sounds": [
+      {
+        "name": "azure:rb/modal",
+        "stream": false
+      }
+    ]
+  },
+  "rb.bell": {
+    "sounds": [
+      {
+        "name": "azure:rb/bell",
+        "stream": false
+      }
+    ]
+  }
+}
